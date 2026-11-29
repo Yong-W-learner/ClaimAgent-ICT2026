@@ -1,0 +1,202 @@
+[
+  {
+    "claim_id": "EVAL-001",
+    "scenario": "normal_fresh",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-001_normal_fresh.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B601X1",
+    "accident_desc": "地库转弯不慎剐蹭车身，现场即时拍摄原图。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-002",
+    "scenario": "normal_fresh",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-002_normal_fresh.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B602X1",
+    "accident_desc": "地库转弯不慎剐蹭车身，现场即时拍摄原图。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-003",
+    "scenario": "normal_fresh",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-003_normal_fresh.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B603X1",
+    "accident_desc": "地库转弯不慎剐蹭车身，现场即时拍摄原图。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-004",
+    "scenario": "normal_fresh",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-004_normal_fresh.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B604X1",
+    "accident_desc": "地库转弯不慎剐蹭车身，现场即时拍摄原图。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-005",
+    "scenario": "normal_fresh",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-005_normal_fresh.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B605X1",
+    "accident_desc": "地库转弯不慎剐蹭车身，现场即时拍摄原图。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-006",
+    "scenario": "normal_wechat",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-006_normal_wechat.jpg",
+    "reported_time": "2026-11-28 15:00:00",
+    "plate_number": "渝B606X1",
+    "accident_desc": "车主通过微信转发的事故照片（无 EXIF），属于正常小额剐蹭。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-007",
+    "scenario": "normal_wechat",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-007_normal_wechat.jpg",
+    "reported_time": "2026-11-28 15:00:00",
+    "plate_number": "渝B607X1",
+    "accident_desc": "车主通过微信转发的事故照片（无 EXIF），属于正常小额剐蹭。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-008",
+    "scenario": "normal_wechat",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-008_normal_wechat.jpg",
+    "reported_time": "2026-11-28 15:00:00",
+    "plate_number": "渝B608X1",
+    "accident_desc": "车主通过微信转发的事故照片（无 EXIF），属于正常小额剐蹭。",
+    "expected_risk": "low",
+    "expected_route": "standard_fast_track"
+  },
+  {
+    "claim_id": "EVAL-009",
+    "scenario": "reused_exact",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-009_reused_exact.jpg",
+    "reported_time": "2026-11-28 16:00:00",
+    "plate_number": "渝B609X1",
+    "accident_desc": "疑似直接复用历史理赔旧图重复报案。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-010",
+    "scenario": "reused_exact",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-010_reused_exact.jpg",
+    "reported_time": "2026-11-28 16:00:00",
+    "plate_number": "渝B610X1",
+    "accident_desc": "疑似直接复用历史理赔旧图重复报案。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-011",
+    "scenario": "reused_exact",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-011_reused_exact.jpg",
+    "reported_time": "2026-11-28 16:00:00",
+    "plate_number": "渝B611X1",
+    "accident_desc": "疑似直接复用历史理赔旧图重复报案。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-012",
+    "scenario": "reused_exact",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-012_reused_exact.jpg",
+    "reported_time": "2026-11-28 16:00:00",
+    "plate_number": "渝B612X1",
+    "accident_desc": "疑似直接复用历史理赔旧图重复报案。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-013",
+    "scenario": "reused_cropped",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-013_reused_cropped.jpg",
+    "reported_time": "2026-11-28 16:20:00",
+    "plate_number": "渝B613X1",
+    "accident_desc": "疑似对历史旧图做轻微裁剪与调亮后去除 EXIF 重复索赔。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-014",
+    "scenario": "reused_cropped",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-014_reused_cropped.jpg",
+    "reported_time": "2026-11-28 16:20:00",
+    "plate_number": "渝B614X1",
+    "accident_desc": "疑似对历史旧图做轻微裁剪与调亮后去除 EXIF 重复索赔。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-015",
+    "scenario": "reused_cropped",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-015_reused_cropped.jpg",
+    "reported_time": "2026-11-28 16:20:00",
+    "plate_number": "渝B615X1",
+    "accident_desc": "疑似对历史旧图做轻微裁剪与调亮后去除 EXIF 重复索赔。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-016",
+    "scenario": "tampered_ps",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-016_tampered_ps.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B616X1",
+    "accident_desc": "疑似使用图像编辑软件局部拼接夸大损伤。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-017",
+    "scenario": "tampered_ps",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-017_tampered_ps.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B617X1",
+    "accident_desc": "疑似使用图像编辑软件局部拼接夸大损伤。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-018",
+    "scenario": "tampered_ps",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-018_tampered_ps.jpg",
+    "reported_time": "2026-11-28 14:30:00",
+    "plate_number": "渝B618X1",
+    "accident_desc": "疑似使用图像编辑软件局部拼接夸大损伤。",
+    "expected_risk": "high",
+    "expected_route": "fraud_investigation"
+  },
+  {
+    "claim_id": "EVAL-019",
+    "scenario": "low_quality_blur",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-019_low_quality_blur.jpg",
+    "reported_time": "2026-11-28 17:00:00",
+    "plate_number": "渝B619X1",
+    "accident_desc": "上传照片严重模糊且分辨率过低，需提示补拍原图。",
+    "expected_risk": "unverifiable",
+    "expected_route": "request_supplement"
+  },
+  {
+    "claim_id": "EVAL-020",
+    "scenario": "low_quality_blur",
+    "image_path": "D:\\HuaWei\\ICT2026\\claim_agent\\data\\test_images\\EVAL-020_low_quality_blur.jpg",
+    "reported_time": "2026-11-28 17:00:00",
+    "plate_number": "渝B620X1",
+    "accident_desc": "上传照片严重模糊且分辨率过低，需提示补拍原图。",
+    "expected_risk": "unverifiable",
+    "expected_route": "request_supplement"
+  }
+]

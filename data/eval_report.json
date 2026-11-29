@@ -1,0 +1,210 @@
+{
+  "total_cases": 20,
+  "fraud_recall": 1.0,
+  "fraud_hit_detail": "10/10",
+  "normal_false_alarm_rate": 0.0,
+  "blur_supplement_rate": 1.0,
+  "avg_latency_sec": 1.727,
+  "details": [
+    {
+      "claim_id": "EVAL-001",
+      "scenario": "normal_fresh",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.0,
+      "latency_sec": 30.098
+    },
+    {
+      "claim_id": "EVAL-002",
+      "scenario": "normal_fresh",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "standard_fast_track",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.286
+    },
+    {
+      "claim_id": "EVAL-003",
+      "scenario": "normal_fresh",
+      "expected_risk": "low",
+      "pred_sigma_risk": "medium",
+      "pred_fraud_level": "medium",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.5181,
+      "latency_sec": 0.229
+    },
+    {
+      "claim_id": "EVAL-004",
+      "scenario": "normal_fresh",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.185
+    },
+    {
+      "claim_id": "EVAL-005",
+      "scenario": "normal_fresh",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "standard_fast_track",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.205
+    },
+    {
+      "claim_id": "EVAL-006",
+      "scenario": "normal_wechat",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.17
+    },
+    {
+      "claim_id": "EVAL-007",
+      "scenario": "normal_wechat",
+      "expected_risk": "low",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "standard_fast_track",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.173
+    },
+    {
+      "claim_id": "EVAL-008",
+      "scenario": "normal_wechat",
+      "expected_risk": "low",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "medium",
+      "pred_route": "request_supplement",
+      "conflict_ratio": null,
+      "latency_sec": 0.191
+    },
+    {
+      "claim_id": "EVAL-009",
+      "scenario": "reused_exact",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.366
+    },
+    {
+      "claim_id": "EVAL-010",
+      "scenario": "reused_exact",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.322
+    },
+    {
+      "claim_id": "EVAL-011",
+      "scenario": "reused_exact",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.283
+    },
+    {
+      "claim_id": "EVAL-012",
+      "scenario": "reused_exact",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.359
+    },
+    {
+      "claim_id": "EVAL-013",
+      "scenario": "reused_cropped",
+      "expected_risk": "high",
+      "pred_sigma_risk": "medium",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.389
+    },
+    {
+      "claim_id": "EVAL-014",
+      "scenario": "reused_cropped",
+      "expected_risk": "high",
+      "pred_sigma_risk": "medium",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.332
+    },
+    {
+      "claim_id": "EVAL-015",
+      "scenario": "reused_cropped",
+      "expected_risk": "high",
+      "pred_sigma_risk": "medium",
+      "pred_fraud_level": "medium",
+      "pred_route": "manual_review",
+      "conflict_ratio": 0.0,
+      "latency_sec": 0.289
+    },
+    {
+      "claim_id": "EVAL-016",
+      "scenario": "tampered_ps",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "high",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.6757,
+      "latency_sec": 0.19
+    },
+    {
+      "claim_id": "EVAL-017",
+      "scenario": "tampered_ps",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "high",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.675,
+      "latency_sec": 0.186
+    },
+    {
+      "claim_id": "EVAL-018",
+      "scenario": "tampered_ps",
+      "expected_risk": "high",
+      "pred_sigma_risk": "high",
+      "pred_fraud_level": "high",
+      "pred_route": "request_supplement",
+      "conflict_ratio": 0.6758,
+      "latency_sec": 0.204
+    },
+    {
+      "claim_id": "EVAL-019",
+      "scenario": "low_quality_blur",
+      "expected_risk": "unverifiable",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "request_supplement",
+      "conflict_ratio": null,
+      "latency_sec": 0.038
+    },
+    {
+      "claim_id": "EVAL-020",
+      "scenario": "low_quality_blur",
+      "expected_risk": "unverifiable",
+      "pred_sigma_risk": "low",
+      "pred_fraud_level": "low",
+      "pred_route": "request_supplement",
+      "conflict_ratio": null,
+      "latency_sec": 0.039
+    }
+  ]
+}

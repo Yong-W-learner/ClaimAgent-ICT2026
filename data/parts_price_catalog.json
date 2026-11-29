@@ -1,0 +1,118 @@
+{
+  "catalog_version": "2026-Q4-SIM-V1",
+  "tier_multipliers": {
+    "economy": 0.85,
+    "midrange": 1.0,
+    "luxury": 1.85
+  },
+  "parts": {
+    "front_bumper": {
+      "name": "前保险杠",
+      "minor": {"action": "局部修复喷漆", "unit_price": 0, "labor_fee": 480},
+      "moderate": {"action": "整形修复喷漆", "unit_price": 180, "labor_fee": 750},
+      "severe": {"action": "更换原厂件并喷漆", "unit_price": 1450, "labor_fee": 680}
+    },
+    "rear_bumper": {
+      "name": "后保险杠",
+      "minor": {"action": "局部修复喷漆", "unit_price": 0, "labor_fee": 450},
+      "moderate": {"action": "整形修复喷漆", "unit_price": 160, "labor_fee": 720},
+      "severe": {"action": "更换原厂件并喷漆", "unit_price": 1350, "labor_fee": 650}
+    },
+    "hood": {
+      "name": "前机舱盖（引擎盖）",
+      "minor": {"action": "局部钣金喷漆", "unit_price": 0, "labor_fee": 650},
+      "moderate": {"action": "钣金修复喷漆", "unit_price": 200, "labor_fee": 1100},
+      "severe": {"action": "更换原厂机盖并喷漆", "unit_price": 2600, "labor_fee": 950}
+    },
+    "front_door": {
+      "name": "前车门",
+      "minor": {"action": "钣金喷漆修复", "unit_price": 0, "labor_fee": 550},
+      "moderate": {"action": "拆装整形喷漆", "unit_price": 220, "labor_fee": 980},
+      "severe": {"action": "更换车门总成并喷漆", "unit_price": 2800, "labor_fee": 1100}
+    },
+    "rear_door": {
+      "name": "后车门",
+      "minor": {"action": "钣金喷漆修复", "unit_price": 0, "labor_fee": 520},
+      "moderate": {"action": "拆装整形喷漆", "unit_price": 200, "labor_fee": 920},
+      "severe": {"action": "更换车门总成并喷漆", "unit_price": 2500, "labor_fee": 1050}
+    },
+    "fender": {
+      "name": "翼子板（叶子板）",
+      "minor": {"action": "局部修复喷漆", "unit_price": 0, "labor_fee": 420},
+      "moderate": {"action": "钣金整形喷漆", "unit_price": 150, "labor_fee": 720},
+      "severe": {"action": "更换翼子板并喷漆", "unit_price": 1100, "labor_fee": 620}
+    },
+    "headlight": {
+      "name": "前大灯总成",
+      "minor": {"action": "灯罩抛光修复", "unit_price": 0, "labor_fee": 260},
+      "moderate": {"action": "支架修复与密封", "unit_price": 180, "labor_fee": 380},
+      "severe": {"action": "更换LED前大灯总成", "unit_price": 2400, "labor_fee": 320}
+    },
+    "taillight": {
+      "name": "尾灯总成",
+      "minor": {"action": "抛光修复", "unit_price": 0, "labor_fee": 200},
+      "moderate": {"action": "局部更换灯壳", "unit_price": 450, "labor_fee": 260},
+      "severe": {"action": "更换尾灯总成", "unit_price": 1150, "labor_fee": 260}
+    },
+    "side_mirror": {
+      "name": "外后视镜",
+      "minor": {"action": "外壳喷漆", "unit_price": 0, "labor_fee": 220},
+      "moderate": {"action": "更换镜片与外壳", "unit_price": 360, "labor_fee": 200},
+      "severe": {"action": "更换电动后视镜总成", "unit_price": 980, "labor_fee": 280}
+    },
+    "front_windshield": {
+      "name": "前挡风玻璃",
+      "minor": {"action": "树脂修补", "unit_price": 120, "labor_fee": 180},
+      "moderate": {"action": "更换原厂前挡风玻璃", "unit_price": 1800, "labor_fee": 480},
+      "severe": {"action": "更换前挡风玻璃及ADAS标定", "unit_price": 1800, "labor_fee": 980}
+    },
+    "rear_windshield": {
+      "name": "后挡风玻璃",
+      "minor": {"action": "密封检修", "unit_price": 100, "labor_fee": 150},
+      "moderate": {"action": "更换后挡风玻璃", "unit_price": 1400, "labor_fee": 420},
+      "severe": {"action": "更换后挡风玻璃总成", "unit_price": 1400, "labor_fee": 480}
+    },
+    "roof": {
+      "name": "车顶盖",
+      "minor": {"action": "局部钣金喷漆", "unit_price": 0, "labor_fee": 750},
+      "moderate": {"action": "整顶钣金喷漆", "unit_price": 250, "labor_fee": 1400},
+      "severe": {"action": "车顶切割更换（需人工核损）", "unit_price": 4200, "labor_fee": 2600}
+    },
+    "body_panel": {
+      "name": "车身侧围面板",
+      "minor": {"action": "局部钣金喷漆", "unit_price": 0, "labor_fee": 520},
+      "moderate": {"action": "钣金整形喷漆", "unit_price": 180, "labor_fee": 880},
+      "severe": {"action": "侧围外板更换喷漆", "unit_price": 1900, "labor_fee": 1450}
+    },
+    "running_board": {
+      "name": "门槛边梁（底大边）",
+      "minor": {"action": "局部整形喷漆", "unit_price": 0, "labor_fee": 460},
+      "moderate": {"action": "钣金拉拔修复喷漆", "unit_price": 150, "labor_fee": 820},
+      "severe": {"action": "底大边切割更换（需人工核损）", "unit_price": 1600, "labor_fee": 1300}
+    },
+    "signal_light": {
+      "name": "转向/示宽灯",
+      "minor": {"action": "灯罩抛光检修", "unit_price": 0, "labor_fee": 120},
+      "moderate": {"action": "更换转向灯总成", "unit_price": 280, "labor_fee": 150},
+      "severe": {"action": "更换转向灯及线束检修", "unit_price": 380, "labor_fee": 240}
+    },
+    "trunk_lid": {
+      "name": "后备箱盖",
+      "minor": {"action": "局部钣金喷漆", "unit_price": 0, "labor_fee": 580},
+      "moderate": {"action": "整形修复喷漆", "unit_price": 180, "labor_fee": 950},
+      "severe": {"action": "更换原厂后备箱盖并喷漆", "unit_price": 2200, "labor_fee": 850}
+    },
+    "pillar": {
+      "name": "车身立柱（A/B/C柱）",
+      "minor": {"action": "局部钣金修复喷漆", "unit_price": 0, "labor_fee": 680},
+      "moderate": {"action": "结构矫正与喷漆（需人工复核）", "unit_price": 300, "labor_fee": 1350},
+      "severe": {"action": "立柱结构件修复（必须人工核损）", "unit_price": 2800, "labor_fee": 2200}
+    },
+    "quarter_panel": {
+      "name": "后翼子板（侧围后板）",
+      "minor": {"action": "局部钣金喷漆", "unit_price": 0, "labor_fee": 520},
+      "moderate": {"action": "钣金整形喷漆", "unit_price": 180, "labor_fee": 920},
+      "severe": {"action": "后翼子板切割更换并喷漆", "unit_price": 2100, "labor_fee": 1500}
+    }
+  }
+}
